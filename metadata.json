@@ -1,0 +1,6 @@
+{
+  "name": "RepoStart Test-App",
+  "description": "Eine einfache Test-App mit fertiger README.md, Dateistruktur-Ansicht und interaktiver Test-Checkliste für dein GitHub-Repository.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

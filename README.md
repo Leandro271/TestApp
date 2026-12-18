@@ -1,11 +1,44 @@
-<div align="center">
+# RepoStart – Zähler Test-App
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Eine kleine, moderne Angular-Zähler-App mit einfacher Projektstruktur und fertiger `README.md` für dein GitHub-Repository.
 
-  <h1>Built with AI Studio</h2>
+## Inhalt
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **Zähler-App**: Erhöhen, Verringern, Zurücksetzen, wählbare Schrittweite (`1`, `5`, `10`, `25`), optionaler Zielwert mit Fortschrittsanzeige, Tastaturkürzel und lokaler Verlauf.
+- **README-Vorschau & Editor**: Direkte Bearbeitung, Kopierfunktion und Download der `README.md`.
+- **Dateistruktur**: Übersicht über die wichtigsten Projektdateien im Repository.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Schnellstart
 
-</div>
+```bash
+# Abhängigkeiten installieren
+npm install
+
+# Entwicklungsserver starten (http://localhost:3000)
+npm start
+
+# Produktions-Build erstellen
+npm run build
+```
+
+## Projektstruktur
+
+```text
+.
+├── README.md
+├── package.json
+├── angular.json
+└── src/
+    ├── index.html
+    ├── styles.css
+    └── app/
+        ├── app.ts
+        └── components/
+            ├── counter-app.ts
+            ├── readme-studio.ts
+            └── file-explorer.ts
+```
+
+## Lizenz
+
+MIT
